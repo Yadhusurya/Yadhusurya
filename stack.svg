@@ -1,0 +1,86 @@
+<svg id="card-stack" xmlns="http://www.w3.org/2000/svg" width="840" height="166" viewBox="0 0 840 166" role="img" aria-label="Technical stack of Yadhusurya R">
+  <style>
+    .stk-tile { opacity: 0; animation: stkFlip 9.5s cubic-bezier(0.16,1,0.3,1) infinite; }
+    @keyframes stkFlip {
+      0%, 4% { opacity: 0; transform: scaleX(0.15) translateY(5px); }
+      15%, 83% { opacity: 1; transform: scaleX(1) translateY(0); }
+      93%, 100% { opacity: 0; transform: scaleX(0.15) translateY(5px); }
+    }
+    
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="165" rx="12" fill="#0c111a" stroke="#1c2a42" />
+  
+  <rect x="24" y="21" width="8" height="8" rx="1.5" fill="#4f9cff" />
+  <text x="40" y="29" fill="#eef4fc" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="13.5" font-weight="600" letter-spacing="-0.01em">stack</text>
+  
+      <g class="stk-tile" style="transform-origin:70.0px 98.0px; animation-delay:0.20s">
+        <rect x="24.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="30.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <rect x="58" y="78" width="24" height="24" rx="5" fill="#00599C"/>
+              <text x="70" y="94" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="700">C++</text>
+        <text x="70.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">C++</text>
+      </g>
+      <g class="stk-tile" style="transform-origin:170.0px 98.0px; animation-delay:0.40s">
+        <rect x="124.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="130.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <rect x="158" y="78" width="24" height="24" rx="5" fill="#659AD2"/>
+              <text x="170" y="94" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="700">C</text>
+        <text x="170.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">C</text>
+      </g>
+      <g class="stk-tile" style="transform-origin:270.0px 98.0px; animation-delay:0.60s">
+        <rect x="224.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="230.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <rect x="259" y="91" width="5" height="11" rx="1.2" fill="#D9A800"/>
+              <rect x="266.5" y="85" width="5" height="17" rx="1.2" fill="#F2C811"/>
+              <rect x="274" y="79" width="5" height="23" rx="1.2" fill="#FFE047"/>
+        <text x="270.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">Power BI</text>
+      </g>
+      <g class="stk-tile" style="transform-origin:370.0px 98.0px; animation-delay:0.80s">
+        <rect x="324.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="330.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <ellipse cx="370" cy="82" rx="11" ry="4" fill="#E38C00"/>
+              <path d="M359 82 v14 c0 2.5 5 4 11 4 s11-1.5 11-4 v-14" fill="none" stroke="#E38C00" stroke-width="2"/>
+              <path d="M359 89 c0 2.5 5 4 11 4 s11-1.5 11-4" fill="none" stroke="#E38C00" stroke-width="1.6"/>
+        <text x="370.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">SQL</text>
+      </g>
+      <g class="stk-tile" style="transform-origin:470.0px 98.0px; animation-delay:1.00s">
+        <rect x="424.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="430.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <rect x="458" y="78" width="24" height="24" rx="4" fill="#217346"/>
+              <path d="M465 84 L475 96 M475 84 L465 96" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+        <text x="470.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">Excel</text>
+      </g>
+      <g class="stk-tile" style="transform-origin:570.0px 98.0px; animation-delay:1.20s">
+        <rect x="524.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="530.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <circle cx="563" cy="83" r="2.6" fill="#93C5FD"/>
+              <circle cx="570" cy="83" r="2.6" fill="#93C5FD"/>
+              <circle cx="577" cy="83" r="2.6" fill="#93C5FD"/>
+              <circle cx="563" cy="90" r="2.6" fill="#93C5FD"/>
+              <circle cx="570" cy="90" r="2.6" fill="#3B82F6"/>
+              <circle cx="577" cy="90" r="2.6" fill="#93C5FD"/>
+              <circle cx="563" cy="97" r="2.6" fill="#93C5FD"/>
+              <circle cx="570" cy="97" r="2.6" fill="#93C5FD"/>
+              <circle cx="577" cy="97" r="2.6" fill="#93C5FD"/>
+        <text x="570.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">ROS</text>
+      </g>
+      <g class="stk-tile" style="transform-origin:670.0px 98.0px; animation-delay:1.40s">
+        <rect x="624.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="630.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <circle cx="664" cy="90" r="6.5" fill="none" stroke="#00A8AD" stroke-width="2.4"/>
+              <circle cx="676" cy="90" r="6.5" fill="none" stroke="#00A8AD" stroke-width="2.4"/>
+              <line x1="661.5" y1="90" x2="666.5" y2="90" stroke="#00A8AD" stroke-width="1.8"/>
+              <line x1="673.5" y1="90" x2="678.5" y2="90" stroke="#00A8AD" stroke-width="1.8"/>
+              <line x1="676" y1="87.5" x2="676" y2="92.5" stroke="#00A8AD" stroke-width="1.8"/>
+        <text x="670.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">Arduino</text>
+      </g>
+      <g class="stk-tile" style="transform-origin:770.0px 98.0px; animation-delay:1.60s">
+        <rect x="724.0" y="54" width="92.0" height="88" rx="8" fill="#121927" stroke="#1c2a42" />
+        <rect x="730.0" y="60" width="4" height="4" rx="1" fill="#1c54b2" />
+        <rect x="760" y="79" width="9" height="9" rx="4.5" fill="#F24E1E"/>
+              <rect x="771" y="79" width="9" height="9" rx="4.5" fill="#FF7262"/>
+              <rect x="760" y="90" width="9" height="9" rx="4.5" fill="#A259FF"/>
+              <circle cx="775.5" cy="94.5" r="4.5" fill="#1ABCFE"/>
+        <text x="770.0" y="127" text-anchor="middle" fill="#9fb2ce" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter','Helvetica Neue',sans-serif" font-size="10.5" font-weight="500">UI / UX</text>
+      </g>
+</svg>
